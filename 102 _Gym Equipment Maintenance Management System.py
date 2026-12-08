@@ -17,16 +17,15 @@ def add_equipment():
         print("Please enter a valid condition")
         return
     else:
-        pass
-    equipment_name_list.append(equipment_name)
-    equipment_id_list.append(equipment_id)
-    condition_list.append(condition)
+        equipment_name_list.append(equipment_name)
+        equipment_id_list.append(equipment_id)
+        condition_list.append(condition)
     return equipment_name_list,equipment_id_list, condition_list
 def record_maintenance():
     equipment_id = input("Please enter your equipment ID: ")
     if equipment_id in equipment_id_list:
         cost = int(input("Please enter your maintenance cost: "))
-        if cost < 0:
+        if cost <   0:
             print("Please enter a valid cost")
             return
         else:
