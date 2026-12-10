@@ -59,14 +59,7 @@ def highest_maintenance_cost():
     print("highest maintenance cost:",name)
 
 while True:
-    print("1. Add equipment")
-    print("2. maintenance records")
-    print("3. Display records")
-    print("4. Calculate total cost")
-    print("5. Count equipment")
-    print("6. Highest maintenance cost")
-    print("7. Exit")
-    choice = input("Please enter your choice: ")
+
     if choice == "1":
         add_equipment()
     elif choice == "2":
